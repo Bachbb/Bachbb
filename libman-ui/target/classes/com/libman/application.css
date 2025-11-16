@@ -1,0 +1,119 @@
+.root {
+    -fx-font-family: "Segoe UI", "Roboto", "Arial";
+    -fx-background-color: #f4f6fb;
+}
+
+.tab-pane .tab-header-area {
+    -fx-padding: 6 12 0 12;
+}
+
+.view-title {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+}
+
+.view-subtitle {
+    -fx-font-size: 13px;
+    -fx-text-fill: #555;
+}
+
+.group-box {
+    -fx-background-color: white;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.05), 6, 0.2, 0, 2);
+}
+
+.group-heading {
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+}
+
+.section-subtitle {
+    -fx-font-size: 13px;
+    -fx-text-fill: #444;
+}
+
+.detail-panel {
+    -fx-background-color: white;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.05), 6, 0.2, 0, 2);
+}
+
+.detail-heading {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+}
+
+.auth-container {
+    -fx-alignment: CENTER;
+}
+
+.form-card {
+    -fx-background-color: white;
+    -fx-padding: 20;
+    -fx-background-radius: 12;
+    -fx-border-radius: 12;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.08), 8, 0.2, 0, 2);
+}
+
+.form-card Label {
+    -fx-font-size: 13px;
+    -fx-text-fill: #333;
+}
+
+.primary-button {
+    -fx-background-color: linear-gradient(to right, #3f87ff, #5676f5);
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8;
+    -fx-padding: 10 16 10 16;
+}
+
+.primary-button:hover {
+    -fx-background-color: linear-gradient(to right, #366fe0, #4a62d4);
+}
+
+.secondary-button {
+    -fx-background-color: transparent;
+    -fx-border-color: #5676f5;
+    -fx-border-radius: 8;
+    -fx-text-fill: #5676f5;
+    -fx-padding: 6 14 6 14;
+}
+
+.secondary-button:hover {
+    -fx-background-color: rgba(86, 118, 245, 0.1);
+}
+
+.feedback-label {
+    -fx-font-size: 13px;
+    -fx-padding: 8 0 0 0;
+}
+
+.feedback-error {
+    -fx-text-fill: #d73f3f;
+}
+
+.feedback-success {
+    -fx-text-fill: #237b23;
+}
+
+.form-hint {
+    -fx-font-size: 12px;
+    -fx-text-fill: #666;
+}
+
+.app-header {
+    -fx-background-color: #ffffff;
+    -fx-alignment: CENTER_LEFT;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.03), 6, 0.2, 0, 1);
+}
+
+.header-title {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+}
+
+

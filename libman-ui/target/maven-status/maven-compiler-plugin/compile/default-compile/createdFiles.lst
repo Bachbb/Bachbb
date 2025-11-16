@@ -1,0 +1,17 @@
+com\libman\view\StaffImportView$1.class
+com\libman\model\Role.class
+com\libman\data\LibraryDataStore.class
+com\libman\model\User.class
+com\libman\view\StaffImportView$2.class
+com\libman\model\ImportItem.class
+com\libman\view\StaffImportView.class
+com\libman\view\ReaderSearchView.class
+com\libman\data\DatabaseConnection.class
+com\libman\LibManApp.class
+com\libman\view\AuthView.class
+com\libman\view\StaffImportView$3.class
+com\libman\model\ImportInvoice.class
+com\libman\security\PasswordService.class
+com\libman\model\Document.class
+com\libman\AppLauncher.class
+com\libman\model\Supplier.class
